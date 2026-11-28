@@ -1,39 +1,9 @@
-# ZANISTARAST CIVILIZATION ENGINE
+# Tarihsel kamu sürümü
 
-## DEFINITION
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-The Civilization Engine converts theoretical structures into operational dynamics.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/engine/00_CIVILIZATION_ENGINE.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## INPUTS
-
-- Entropy pressure
-- Cognitive expansion
-- Ethical balance
-- Social complexity
-
----
-
-## CORE PROCESSES
-
-1. Indicator Detection
-2. Center Law Stabilization
-3. Rebalancing Model
-4. Collapse Reset
-5. Unified Integration
-
----
-
-## OUTPUTS
-
-- Civilization stability
-- Reduced collapse probability
-- Long-term continuity
-
----
-
-## SCIENTIFIC ROLE
-
-Acts as the operational core linking all Zanistarast theories into a functional system.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

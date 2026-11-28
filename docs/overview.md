@@ -1,45 +1,9 @@
-# SYSTEM OVERVIEW
+# Tarihsel kamu sürümü
 
-## What is Zanistarast?
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Zanistarast is a unified scientific framework describing:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/overview.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- dimensional emergence
-- geological evolution
-- biological transition
-- mind formation
-- ethical structuring
-- civilization stabilization
-- unified time integration
-
-The system treats each theory as a modular scientific layer.
-
----
-
-## Core Principle
-
-Reality evolves through progressive dimensional transitions:
-
-DIMENSION → LIFE → MIND → ETHICS → CIVILIZATION → STABILITY
-
----
-
-## System Structure
-
-1. Foundational Dimensions
-2. Evolutionary Transition Models
-3. Cognitive Expansion
-4. Moral Structuring
-5. Civilizational Equilibrium
-6. Unified Field Integration
-7. Time Theory Extension
-
----
-
-## Purpose
-
-This framework aims to provide:
-
-- interdisciplinary synthesis
-- long-term civilization models
-- entropy-driven transformation analysis
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

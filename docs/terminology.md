@@ -1,22 +1,9 @@
-# TERMINOLOGY
+# Tarihsel kamu sürümü
 
-## Dimension
-Structural layer of reality describing complexity level.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Collapse
-Loss of structural stability leading to reset phases.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/terminology.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## Reset
-Reorganization after entropy saturation.
-
-## Unified Mind
-Integration stage where cognition aligns with ethical stabilization.
-
-## Civilization Framework
-Macro-scale system where collective intelligence stabilizes.
-
-## Entropy Transition
-Energy and order transformation driving evolution.
-
-## Unified Field
-Final synthesis connecting all theoretical layers.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

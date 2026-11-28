@@ -1,0 +1,695 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/ZANISTARAST-TEORILER",
+  "source_commit": "30c47fb4805f2d842aec652d8e5638469386d09d",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": "NAVIGATION.md",
+      "git_blob": "1e0bdcae254cc937047d3ac49dc1526f0fbdedfc",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "e36779eeb6a4ae50ae447a3d018f457bc56ff811",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/00_ZANISTARAST_AXIOMS.md",
+      "git_blob": "76ffa54ac081368748c669a202fa1a0fcfd6e213",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/01_FOUNDATIONAL_AXIOMS.md",
+      "git_blob": "fc3e68b2b01ec3aea5835be7e0ff752ad89b3051",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/02_AXIOM_INTERACTION_MODEL.md",
+      "git_blob": "d55f1b36776e9a5885181d88e1b0059f05f4c659",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/03_AXIOM_TESTABILITY_FRAME.md",
+      "git_blob": "7f68f1bbf6a56bfb774ed590922147b7002de85e",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/04_AXIOM_LIMITS_AND_FAILURE_CONDITIONS.md",
+      "git_blob": "16a9bcaa4ae45ebc8b7e83cf74f7dfc67f96c943",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/05_AXIOM_INTEGRATION_MATRIX.md",
+      "git_blob": "c60fac2b63f7b369a9e19252ad1b317941de4102",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/06_AXIOM_SYSTEM_VALIDATION.md",
+      "git_blob": "5b5026f3c83d9170b48b3460a8db31048df54bbd",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/07_AXIOM_SYSTEM_LIMITS.md",
+      "git_blob": "f6f767c480f1d9cdfe8972426533d5baf2aa6581",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/08_AXIOM_SYSTEM_INTEGRATION.md",
+      "git_blob": "9b546cd9d79f8c4eb40a3ad3bcc4985cfeb73884",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/09_AXIOM_SUMMARY_MASTER.md",
+      "git_blob": "0a300f2eea797647923339d25b36da881c92fc4b",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-AXIOM/10_THEORY_BLOCKS_APPLICATION_FIELDS.md",
+      "git_blob": "223a22f461cd4ad3334b7223364678e4ef86b868",
+      "mode": "100644"
+    },
+    {
+      "path": "archive/superseded/Terminology/SOZLUK_2026-03-21.md",
+      "git_blob": "dfd92d1743dc77327d44121aa72815f95cc30b53",
+      "mode": "100644"
+    },
+    {
+      "path": "archive/superseded/theories/05_COLLAPSE_RESET_THEORY/05_SPIRIT_PHASE_AND_ANGELS.md",
+      "git_blob": "9c8fea944a11a3d6913f223215e307502e5079a1",
+      "mode": "100644"
+    },
+    {
+      "path": "citations/00_CITATION_STYLE.md",
+      "git_blob": "6f78a42ddd0c87e297d88aaa8a9fa7d0ba6755ac",
+      "mode": "100644"
+    },
+    {
+      "path": "citations/01_REFERENCE_REGISTRY.md",
+      "git_blob": "82a8f9785b838dcca58b1dc2a7a3d2536252edc8",
+      "mode": "100644"
+    },
+    {
+      "path": "diagrams/ime-theory-flow.png",
+      "git_blob": "f337f9fefc9280a14ff8abcfe44ced45c9ef9851",
+      "mode": "100644"
+    },
+    {
+      "path": "diagrams/master-architecture.png",
+      "git_blob": "6ad38c71cf9817502e1de94efe4e653ef0c57f71",
+      "mode": "100644"
+    },
+    {
+      "path": "diagrams/system-map.png",
+      "git_blob": "0d3828854b1159bbbcea503fa180b85acf3b231c",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "312510036f6c6516468296019b9dff2e489e74a8",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/master_architecture_index.md",
+      "git_blob": "329c139fc79e3fecdc9dbb2cfc6f607b23331b41",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/methodology.md",
+      "git_blob": "6a9cc20eafbc945b6592c437d9cabfd432323704",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/overview.md",
+      "git_blob": "63fd43a04d8f885038caa36784906c8702ae366b",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/release_candidate_structure.md",
+      "git_blob": "b7c31fe9bbdf95f3f049d4cb2743771b4fe395da",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/research_program_blueprint.md",
+      "git_blob": "ce415d786b820d69299c164b626a4d5abe9f7c1a",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "git_blob": "f4fef16176e043397172a3a08997e374a82758b3",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/scientific_navigation_map.md",
+      "git_blob": "32a1b61b2faa7348e320d7a64edf72c6f375ad48",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/scientific_validation_layer.md",
+      "git_blob": "0e216e9b842f2e740166e404c050f39aa8d00143",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/system_master_diagram.md",
+      "git_blob": "700d0bfe765c0592d335931ebe03b4a4a6ebb507",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/terminology.md",
+      "git_blob": "28a3f0555eb98e505b9980ab51ecaefdf24721c6",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/unified_scientific_abstract.md",
+      "git_blob": "94f2f292bd5404915fc37166a25d2a3294922163",
+      "mode": "100644"
+    },
+    {
+      "path": "eguations/META_EQUATION_ZANISTARAST/00_META_EQUATION_ZANISTARAST.md",
+      "git_blob": "62f1ae19c3c7abb5531f84ff1617de25dfb30fb4",
+      "mode": "100644"
+    },
+    {
+      "path": "eguations/META_EQUATION_ZANISTARAST/01_META_EQUATION — ZANISTARAST_UNIFIED_MODEL.md",
+      "git_blob": "50397735c356487b8cdc229cd74ff32ffa1924e0",
+      "mode": "100644"
+    },
+    {
+      "path": "eguations/NEWROZA_KAWA_CIVILIZATION_EQUATION/00_NEWROZA_KAWA_CIVILIZATION_EQUATION.md",
+      "git_blob": "94e908f950db0fd7a89eccb1f32f313a1c7b0d44",
+      "mode": "100644"
+    },
+    {
+      "path": "eguations/NEWROZA_KAWA_CIVILIZATION_EQUATION/01_CIVILIZATION_EQUATIONS — NEWROZA_KAWA_FORMAL_MODEL.md",
+      "git_blob": "0156fec937faff271814d410b5dce206a27657ca",
+      "mode": "100644"
+    },
+    {
+      "path": "eguations/ZANISTARAST_UNIFIED_FIELD_THEORY/00_ZANISTARAST_UNIFIED_FIELD_THEORY.md",
+      "git_blob": "19162a12b736ea22bee3fb943b138d89da8569a1",
+      "mode": "100644"
+    },
+    {
+      "path": "eguations/ZANISTARAST_UNIFIED_FIELD_THEORY/01_UNIFIED_FIELD_THEORY — ZANISTARAST_DIMENSIONAL_SYNTHESIS.md",
+      "git_blob": "bbb4241cb8dd1075c69de3d4d6ebfc275b99da87",
+      "mode": "100644"
+    },
+    {
+      "path": "engine/00_CIVILIZATION_ENGINE.md",
+      "git_blob": "6ed23e5cbee101612cebd4d6ad257f5325cadc53",
+      "mode": "100644"
+    },
+    {
+      "path": "experiments/00_EXPERIMENTAL_FRAMEWORK.md",
+      "git_blob": "19bf8e304d18aa2b539c4b019018f540675958c8",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/00_FRAMEWORK_CORE.md",
+      "git_blob": "58fefc1ecaf4b4a0e1935ed9a8bd25dda19e87f3",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/00_GLOBAL_SCIENTIFIC_FRAMEWORK.md",
+      "git_blob": "f87b11cbd631855c1898ba0759c631ba0d5a9280",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/01_MASTER_SCIENCE_INDEX.md",
+      "git_blob": "0462633e208d7cabe8096feee3370f2119381621",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/02_UNIFIED_MIND_THEORY.md",
+      "git_blob": "8294aedbe0f1df7c46b4442dfafff3c949b6498f",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/03_FINAL_THEORY_STABILITY_PROOF.md",
+      "git_blob": "0120e3237afc78b6609f40442784bdaa3c981391",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/04_FINAL_NOBEL_LEVEL_SCIENTIFIC_SUMMARY.md",
+      "git_blob": "76667f332ce09e4705ebe26e524e00ba7d19cada",
+      "mode": "100644"
+    },
+    {
+      "path": "models/MASTER_MAP_ZANISTARAST/00_MASTER_MAP_ZANISTARAST.md",
+      "git_blob": "af09335789eeb22580a4ed930966d77f19e59386",
+      "mode": "100644"
+    },
+    {
+      "path": "models/MASTER_MAP_ZANISTARAST/01_MASTER_MAP — ZANISTARAST_THEORETICAL_FRAME.md",
+      "git_blob": "60a5da7849cdc413bb98d2d10b75c0564a70c517",
+      "mode": "100644"
+    },
+    {
+      "path": "models/ZANISTARAST_MASTER_MODEL/00_ZANISTARAST_MASTER_MODEL.md",
+      "git_blob": "01e8e8bde37cfc126893443ff589cc0f9fd3707c",
+      "mode": "100644"
+    },
+    {
+      "path": "models/ZANISTARAST_MASTER_MODEL/01_MASTER_SYNTHESIS — DIMENSIONAL_CONTINUITY_AND_CIVILIZATION_RESULT.md",
+      "git_blob": "975560759f8839ffd8443f114e276077fb52e511",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/00_MAIN_THEORETICAL_PAPER.md",
+      "git_blob": "5b2633914eb49f4ac1a0a32322d87773c130314b",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/00_SCIENTIFIC_PUBLICATION_ARCHITECTURE.md",
+      "git_blob": "ae3537731ec21335cd2c018342ef7dc4b1dd5d70",
+      "mode": "100644"
+    },
+    {
+      "path": "research/00_RESEARCH_INDEX.md",
+      "git_blob": "961bd9df3582f6699218abd5e2d9ab3433d9fa99",
+      "mode": "100644"
+    },
+    {
+      "path": "research/01_CITATION_STYLE.md",
+      "git_blob": "ed5d23ab5ef3ca792874d7420db4335c880a94ab",
+      "mode": "100644"
+    },
+    {
+      "path": "research/02_SCIENTIFIC_NAVIGATION.md",
+      "git_blob": "4e154e8bbf3a10149b4806002d2aad2329bde799",
+      "mode": "100644"
+    },
+    {
+      "path": "research/03_RESEARCH_INDEX.md",
+      "git_blob": "1e4cedcd29a5c4e548d4517cf8246a50d589ff96",
+      "mode": "100644"
+    },
+    {
+      "path": "research/04_CITATION_MATRIX.md",
+      "git_blob": "6a3eb6ea5681a1cd42cdc233e07be5e0e81dfa84",
+      "mode": "100644"
+    },
+    {
+      "path": "research/05_SCIENTIFIC_NAVIGATION_MAP.md",
+      "git_blob": "67b49fe5581a14051f43a5f32e5f6a4ad02efd98",
+      "mode": "100644"
+    },
+    {
+      "path": "research/06_RESEARCH_INDEX.md",
+      "git_blob": "518625d1827a73fe7636ecbb4f4ba37720ad2023",
+      "mode": "100644"
+    },
+    {
+      "path": "research/07_CITATION_SYSTEM.md",
+      "git_blob": "8ca264bf628986ac1f79e97d8bce4d0023589193",
+      "mode": "100644"
+    },
+    {
+      "path": "research/08_SCIENTIFIC_NAVIGATION.md",
+      "git_blob": "cfc370d8b2154c5edce8d1950364061e3a0befe4",
+      "mode": "100644"
+    },
+    {
+      "path": "system/00_SYSTEM_ARCHITECTURE.md",
+      "git_blob": "72a950855b0f13de79583ba6ff2d3c400e022545",
+      "mode": "100644"
+    },
+    {
+      "path": "system/01_CIVILIZATION_STABILIZATION_CORE.md",
+      "git_blob": "82b2eea341c6d5d95ff198ec19eb3f740b1c30b9",
+      "mode": "100644"
+    },
+    {
+      "path": "system/02_UNIFIED_FIELD_LAYER.md",
+      "git_blob": "16f87907776e997205213501f20b3d56e596acaa",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/00_ZANISTARAST_HISTORY_THEORY.md",
+      "git_blob": "27572db985af27d970255f268e00457851cfb4b7",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/01_PHYSICAL_FOUNDATION.md",
+      "git_blob": "ed652883bb935ebcf8212790b847698a75d8f1eb",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/02_BIYOLOJIDEN_FIZIGE_GECIS_MEKANIZMASI.md",
+      "git_blob": "53b72684f65540d248414ed5833ba74ccc274103",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/03_BOYUTSAL_ACILIM.md",
+      "git_blob": "3ea4badd8bd5b675d267c2acc9adc997b37a8cc0",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/04_BOYUTSAL_ACILIMIN_MATEMATİKSEL_ILKESI.md",
+      "git_blob": "8a4f4ba2fd52613db8a65da6fbf30d0a8c4bd554",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/05_BOYUTSAL_ACILIMIN_RESET_MEKANIZMASI.md",
+      "git_blob": "cd77d4c285cd224de0ce6b47786c6e3e21591f59",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/06_UST_BOYUTUN_ZORUNLULUGU.md",
+      "git_blob": "faee786e8ddaf4913a6c5eebde949d3177a2bf32",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/07_ZIHIN_BOYUTUNUN_ILK_EVRESI_ZEKA.md",
+      "git_blob": "86d468f962ff79b22698badfd73b549fee77035b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/01-BOYUTSAL-ACILIM-TEORISI/08_INSAN_3_VE_5_BOYUT_VARLIGI_POTANSIYELE_SAHIP_.md",
+      "git_blob": "34d20c0b78a3c4ae897e1f540a71a33a20d9ef3c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/00_GEOLOGICAL_EVOLUTION.md",
+      "git_blob": "ae338843230fd1e87b06644da8dc69c1d716d3c5",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/01_JEOLOJIK_CAGLAR.md",
+      "git_blob": "312467f35fd237858d2405415f3d21edccd103c6",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/02_JEOLOJIK_CAGLAR.md",
+      "git_blob": "339eae10db0b8223e48bc228ad6eb88d53165d8b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/03_ZIHIN_ESIGI.md",
+      "git_blob": "9d0ac8fd2c4479266f81ae0d4cb2779b99979886",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/04_TRANSITION_FROM_RATIONAL_MIND_TO_HUMAN_ERA.md",
+      "git_blob": "e046e56f323d8567884f16af5245dd1f3f89e53d",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/05_MAJOR_PHASES_OF_GEOLOGICAL_AGES.md",
+      "git_blob": "a12eb263191af81270c0d75b02e23aeb7f306c50",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/06_PREPARATION_OF_HUMAN_REASON_AND_DESCENT.md",
+      "git_blob": "e21dbdbd222b351294835c2e5c66fffd931e1ea0",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/02-GEOLOGICAL_EVOLUTION/07_GEOLOGICAL_LIMIT_AND_TRANSITION_TO_BIOLOGICAL_PHASE.md",
+      "git_blob": "0c9a623575bb572020fb64fb3bfdc6109954fba9",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/03_BIOLOGICAL_PHASE_THEORY/00_BIOLOGICAL_PHASE_THEORY.mD",
+      "git_blob": "5b0a4f3c69071baab3edf2b0e58f11df08f4efe4",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/03_BIOLOGICAL_PHASE_THEORY/01_BIOLOGICAL_DIMENSION_OPENING.md",
+      "git_blob": "2fa29ed6577f5f3fad88ff04d228e9e86b72a026",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/03_BIOLOGICAL_PHASE_THEORY/02_MULTICELLULAR_EXPANSION_AND_COMPLEXITY.md",
+      "git_blob": "a3d2aa9bc473e50843cf29682c5a1eee74e20f3b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/03_BIOLOGICAL_PHASE_THEORY/03_NEURAL_EMERGENCE_PHASE.md",
+      "git_blob": "89eed9891f4e54c210dde193d24d985d014e5e5c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/03_BIOLOGICAL_PHASE_THEORY/04_INSTINCT_INTELLIGENCE_PHASE.md",
+      "git_blob": "466eecae0e8eef6c4f56b417d7b659f472e761cd",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/03_BIOLOGICAL_PHASE_THEORY/05_BIOLOGICAL_LIMIT_AND_MIND_TRIGGER.md",
+      "git_blob": "55c51f2164c7959ba31df84aa25b00bce2e3b5fd",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/04_MIND_DIMENSION_THEORY/00_MIND_DIMENSION_THEORY.md",
+      "git_blob": "3e48a9df0cd85f60b25368c35b696d0421fe1756",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/04_MIND_DIMENSION_THEORY/01_MIND_DIMENSION_FOUNDATION.md",
+      "git_blob": "805b5350e568d35b17777d6a3e371b3ecbef66e3",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/04_MIND_DIMENSION_THEORY/02_MIND_DIMENSION_EXPANSION.md",
+      "git_blob": "48a752cb5360b14f758d9930b6d1a3f917a24ed7",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/04_MIND_DIMENSION_THEORY/03_MIND_LIMIT_AND_THRESHOLD.md",
+      "git_blob": "67b01a88206e1da987acb9857ef92071c7b693ce",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/04_MIND_DIMENSION_THEORY/04_MIND_TO_MORAL_TRANSITION .md",
+      "git_blob": "1b893d49a10c5289b5b25ce007098e8ddb1fee73",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/04_MIND_DIMENSION_THEORY/05_MIND_DIMENSION_LIMIT_AND_TRANSITION.md",
+      "git_blob": "818488c38eae34ece2ddb15a16880568fba9540c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/05_COLLAPSE_RESET_THEORY/00_COLLAPSE_RESET_THEORY.md",
+      "git_blob": "87b72a89204be7f8013ed7b5f8fe03806f542330",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/05_COLLAPSE_RESET_THEORY/01_CONTRACTION_AND_RESET_PHASE.md",
+      "git_blob": "71ac90b5d5a912302e3685a3f673d20f8c0efadf",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/05_COLLAPSE_RESET_THEORY/02_COLLAPSE_MECHANISM.md",
+      "git_blob": "36ea26e34b7f1079ec414294104ac82bb4440cd9",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/05_COLLAPSE_RESET_THEORY/03_COLLAPSE_TO_ETHICS_TRANSITION.md",
+      "git_blob": "89335277851d567e727dcf1a1d60113e64d60c3f",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/05_COLLAPSE_RESET_THEORY/04_PREPARATION_FOR_MORAL_DIMENSION.md",
+      "git_blob": "c64e25fa894cffee70799d60b5b238a177adf671",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/05_COLLAPSE_RESET_THEORY/06_SPIRIT_TO_HUMAN_TRANSITION.md",
+      "git_blob": "e4cabdc60b3f6305ba31c68e2518216c8cd78c5b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/00_MORAL_DIMENSION_HUMAN_THEORY.md",
+      "git_blob": "3e07675c8d7cdaaf164a2da97763dbde41559e50",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/01_OPENING_OF_THE_MORAL_DIMENSION.md",
+      "git_blob": "4cd90573d95ccc41ad218383173bafc4061d5cec",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/02_FIRST_MORAL_PHASE_ADAM.md",
+      "git_blob": "28d7c64db44187be212bd01cb66625ad02402e35",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/03_FIRST_SOCIAL_SPLIT_QABIL_HABIL.md",
+      "git_blob": "e16c541de60f1b0e6ae045833b7270dc5b1af0fe",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/04_NOAH_PHASE_FIRST_GLOBAL_RESET.md",
+      "git_blob": "630dddcbddcaa0fb03bcf3431d0851980a074672",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/05_ABRAHAM_PHASE_CONSCIOUS_MORAL_CENTER.md",
+      "git_blob": "7ad537736286c04040cb5047451f8569f3fb90f5",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/06_MOSES_PHASE_MORAL_TO_LAW_TRANSITION.md",
+      "git_blob": "162596067563b902dd3eacc1d7519b4b6514e003",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/07_DAVID_SOLOMON_PHASE_POWER_AND_MORAL_BALANCE.md",
+      "git_blob": "3647585a90c6ae391ad502d55134461cdee554e4",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/08_JESUS_PHASE_MERCY_AND_MORAL_RECALL.md",
+      "git_blob": "0e799b594f7759c856628e5b40f55eac7892d3fa",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/06_MORAL_DIMENSION_HUMAN_THEORY/09_MUHAMMAD_PHASE_COMPLETION_OF_MORAL_AXIS.md",
+      "git_blob": "708477eb7995aac354e2c613cd09e801c92c1697",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/00_NEWROZA_KAWA_CIVILIZATION_THEORY.md",
+      "git_blob": "44b75634279a1feeaece1c6ba644372851a7441c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/01_NEWROZA_KAWA_CIVILIZATION_ENTRY_POINT.md",
+      "git_blob": "bfc89b0d8e975ac3ab5b2ed7cc1b14967193df01",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/02_NEWROZA_KAWA_CORE_FRAMEWORK.md",
+      "git_blob": "6d60f925456c2fd7af5eaecd1f3451bfc3c8fc2c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/03_EKOSİSTEMAL_STABILIZATION_ENGINE.md",
+      "git_blob": "2728070dc92cb68abd4e2d51a48f098ae4d11f1b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/04_INTERVENTION_PROTOCOLS.md",
+      "git_blob": "ef2e3fb418bb7a1fa35b02af374013ee985ef38d",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/05_REBALANCING_MODEL.md",
+      "git_blob": "a2da3e8983e4b2233c30999977f682ccd293917f",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/06_Collapse_Exit_Mechanism.md",
+      "git_blob": "e98a1ed6b3b7e0afaec875ae60d7145d80e6c149",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/07_FINAL_SYNTHESIS_NEWROZA_KAWA.md",
+      "git_blob": "f89bf1f07b37e57e51aac05a8d66b72e320fb5f1",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/08_INDICATOR_SYSTEM.md",
+      "git_blob": "39dd4374fe6563bb27a4fdd43b4a2ce5b865795c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/09_CENTER_LAW.md",
+      "git_blob": "0934b506e87c1aba019da8c50cf36157b914a982",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/10_UNIFIED_EQUATION.md",
+      "git_blob": "609bdec4afebbcf1defce77aec8ef54f72dedcae",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/11_UNIFIED_MIND_THEORY.md",
+      "git_blob": "ca949db580c9a40f8d66a016df88c904cfaa8c07",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/12_TIME_THEORY_FINAL_INTEGRATION.md",
+      "git_blob": "954966e0d108267504cc4db5a7f2aba5e5d0d6a6",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/13_FINAL_MASTER_SYNTHESIS.md",
+      "git_blob": "04c08f7d5f0aa5a44144334dc99ea2655e617a7d",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/00_TIME_THEORY_UNIFIED_MIND.md",
+      "git_blob": "b4db52d9707d98a2576a70c308fe0de073786e0b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/01_TIME_THEORY_RASTERAST_ZANISTARAST.md",
+      "git_blob": "25665ac5f24f16d96ad1928355ab1fc29e8f9098",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/02_UNIFIED_MIND_THEORY_ZANISTARAST.md",
+      "git_blob": "22ef5d416779a932d4b42c5bc51a39154d204901",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/03_TIME_MIND_SYNTHESIS_ZANISTARAST.md",
+      "git_blob": "a60bd2ef55b9eaf731f4f96d87b074fab682a1d6",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/04_TIME_ENTROPY_AND_DIMENSIONAL_TRANSITION.md",
+      "git_blob": "002955956538da653a99a442646d57b063f3dbe0",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/05_UNIFIED_MIND_THEORY_ZEKA_AKIL_AHLAK.md",
+      "git_blob": "19797777b9742e3d79fc9eb1895e3a35943f906b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/06_TIME_ENTROPY_AND_DIMENSIONAL_TRANSITION.md",
+      "git_blob": "e2bfd63c1e5feffa938595026ef96fbc31ea64b7",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/07_UNIFIED_MIND_THEORY_INTELLIGENCE_REASON_MORALITY.md",
+      "git_blob": "9d54cbb253904f8accf4692d7552554873368363",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/08_UNIFIED_MIND_THEORY_DIMENSIONAL_TRANSITION.md",
+      "git_blob": "8fbeb6dc4fa22992b6a1d9375f619ef7ae369e7e",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/09_UNIFIED_MIND_THEORY_SYNTHESIS.md",
+      "git_blob": "ab1da9221c49d0d94e6ca8b1073d278880620b56",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/10_TIME_THEORY_AKHIRAH_EXTENSION.md",
+      "git_blob": "45149871ed4aedfdc1b8f3f861a1a9aaabc3a601",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/11_UNIFIED_FIELD_3PLUS2PLUS1.md",
+      "git_blob": "9a7dec72101b0a270876af2e51e3a0f53b4482c2",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/08_ZAMAN_THEORY/12_NEWROZA_KAWA_STABILIZATION_FRAMEWORK.md",
+      "git_blob": "f05eeac650cdbe3774381bde398c642008416f94",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/00_VALIDATION_PROTOCOL.md",
+      "git_blob": "c2984e4c6641fd5fe2e8a35beb6554202f53bb8e",
+      "mode": "100644"
+    }
+  ]
+}

@@ -1,31 +1,9 @@
-# EXPERIMENTAL FRAMEWORK
+# Tarihsel kamu sürümü
 
-## PURPOSE
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Simulation and conceptual testing environment for Zanistarast models.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/experiments/00_EXPERIMENTAL_FRAMEWORK.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## EXPERIMENT TYPES
-
-1. Mind Evolution Simulation
-2. Civilization Collapse Simulation
-3. Stabilization Engine Testing
-4. Entropy Transition Scenarios
-5. Unified Field Interaction Models
-
----
-
-## OUTPUTS
-
-- stability indicators
-- transition thresholds
-- ethical shift patterns
-- system resilience metrics
-
----
-
-## LONG TERM GOAL
-
-Transform conceptual theory into measurable scientific models.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

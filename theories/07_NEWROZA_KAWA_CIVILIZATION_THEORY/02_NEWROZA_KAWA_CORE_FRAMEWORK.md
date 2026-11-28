@@ -1,24 +1,9 @@
-1️⃣ Newroza Kawa neden yeni bir uygarlık modeli?
-önceki uygarlıklar = dengesiz büyüme
-bu model = stabilizasyon
-2️⃣ 3 ana sütun
+# Tarihsel kamu sürümü
 
-Knowledge (Zanistarast)
-        +
-Moral Axis
-        +
-Ecological Balance
-3️⃣ Merkezi yasa (çok önemli)
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Power → must submit to Knowledge
-4️⃣ Sistem hedefi
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/theories/07_NEWROZA_KAWA_CIVILIZATION_THEORY/02_NEWROZA_KAWA_CORE_FRAMEWORK.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-Collapse prevention
-↓
-Civilization stabilization
-↓
-Unified field structure
-5️⃣ Son satır (mutlaka)
-
-This framework becomes the base of all following sections.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

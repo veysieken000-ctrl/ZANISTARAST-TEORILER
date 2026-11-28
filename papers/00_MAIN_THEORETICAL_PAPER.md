@@ -1,47 +1,9 @@
-# MAIN THEORETICAL PAPER
+# Tarihsel kamu sürümü
 
-## TITLE
-Zanistarast Unified Dimensional Framework
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/papers/00_MAIN_THEORETICAL_PAPER.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## ABSTRACT
-
-This paper presents a unified scientific framework describing dimensional emergence,
-geological evolution, biological expansion, mind transition, ethical stabilization,
-civilization continuity, and time-field integration.
-
----
-
-## KEY CONCEPTS
-
-- Dimensional Evolution
-- Mind Transition
-- Ethical Axis Formation
-- Civilization Stabilization
-- Unified Field Integration
-
----
-
-## STRUCTURE
-
-1. Foundational Axioms
-2. Theory Blocks
-3. System Architecture
-4. Civilization Engine
-5. Time Theory
-6. Unified Field Synthesis
-
----
-
-## PURPOSE
-
-To create a continuous scientific framework connecting natural evolution,
-mind emergence, and long-term civilization dynamics.
-
----
-
-## STATUS
-
-ACTIVE RESEARCH DOCUMENT
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

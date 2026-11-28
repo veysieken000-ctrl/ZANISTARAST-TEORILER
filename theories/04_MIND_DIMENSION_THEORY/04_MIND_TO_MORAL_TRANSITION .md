@@ -1,76 +1,9 @@
-Zihinden Ahlak Boyutuna Geçiş
-(Mind → Moral Transition)
-Bu bölüm, zihin boyutunun neden tek başına sürdürülebilir olmadığını ve neden ahlak boyutuna geçişin zorunlu hale geldiğini açıklar.
-1️⃣ Zihnin Ürettiği Sorun
-Zihin:
-seçenek üretir
-analiz yapar
-güç oluşturur
-Ancak:
-Text
-Kodu kopyala
-Doğruyu belirleme mekanizması yoktur.
-Bu yüzden zihin:
-yönsüz güç üretir.
-2️⃣ Zihin Çağının Krizi
-Bir noktada:
-bilgi hızlanır
-teknoloji büyür
-kontrol zorlaşır
-Sonuç:
+# Tarihsel kamu sürümü
 
-Bilgi ↑ → Güç ↑ → Risk ↑
-Bu eşikte sistem kararsızlaşır.
-3️⃣ Zihnin Çözemedikleri
-Zihin şunları cevaplayamaz:
-Neden adalet?
-Neden merhamet?
-Neden sorumluluk?
-Çünkü bunlar:
-hesap değil, değer sorularıdır.
-4️⃣ Üst Boyut İhtiyacı
-Zanistarast yasası:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Alt boyut kendi sınırına ulaşınca
-üst boyut zorunlu olarak açılır.
-Bu nedenle:
-➡️ Ahlak boyutu açılmalıdır.
-5️⃣ Geçiş Eşiği
-Zihin → Ahlak geçişi:
-biyolojik evrim değildir
-zihinsel büyüme değildir
-Bu:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/theories/04_MIND_DIMENSION_THEORY/04_MIND_TO_MORAL_TRANSITION .md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-ONTolojik yön değişimidir.
-6️⃣ İnsan Neden Gerekti?
-Hayvan:
-zekâ taşır
-ama sorumluluk taşımaz.
-İnsan:
-akıl taşır
-seçim yapar
-sonuç yüklenir.
-Bu nedenle:
-insan = zihin + sorumluluk.
-7️⃣ 4. Boyut Bağlantısı (Felsefi Çıkarım)
-Zihin tek başına:
-yön seçemez.
-Geçiş:
-anlam arayışıyla başlar.
-Bu nokta:
-boyut hazırlığı olarak yorumlanabilir.
-8️⃣ Kur’an ile Uyum (Genel Çerçeve)
-İnsan:
-emanet yüklenmiştir
-seçim sahibi kılınmıştır.
-Bu anlayış:
-➡️ ahlak boyutunun açıldığını gösterir.
-9️⃣ Sonuç
-Zihin çağının son sonucu:
-
-Zihin → Kriz → Geçiş
-Ahlak boyutu:
-zihnin devamı değil,
-dengeleyicisidir.
-
-feat: add mind to moral transition theory (04)
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

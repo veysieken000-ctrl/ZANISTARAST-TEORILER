@@ -1,42 +1,9 @@
-# SCIENTIFIC NAVIGATION
+# Tarihsel kamu sürümü
 
-## TOP-LEVEL MAP
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-1) Axioms
-- ZANISTARAST-AXIOM/00_ZANISTARAST_AXIOMS.md
-- ZANISTARAST-AXIOM/01_FOUNDATIONAL_AXIOMS.md
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<archive/2026-11-28/snapshot/NAVIGATION.md>)
+- [Güncel giriş](current/README.md)
+- [Sürüm ve statü kaydı](CURRENT.json)
 
-2) Dimensional / Geological / Biological / Mind / Ethics
-- theories/
-
-3) Collapse / Reset
-- theories/ (Collapse Reset)
-- validation/ (collapse tests)
-
-4) Civilization Theory + Equations
-- theories/
-- equations/
-
-5) Time Theory + Unified Field
-- theories/
-- papers/
-
----
-
-## TRACE RULE (NO BROKEN PATH)
-
-Every file must include:
-- Previous layer link
-- Next layer link
-- Related models/equations link
-- Citations section (if external references used)
-
----
-
-## RECOMMENDED FILE FOOTER TEMPLATE
-
-**Previous:** (link)  
-**Next:** (link)  
-**Related:** (links)  
-**Citations:** (ZC entries)
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

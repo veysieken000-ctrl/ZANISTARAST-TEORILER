@@ -1,42 +1,9 @@
-1. Çok Hücreli Yaşama Geçiş
-Tek hücreli faz:
-Çeşitlilik üretmiştir
-Ama karmaşıklık sınırlıdır.
-Bunun ardından:
+# Tarihsel kamu sürümü
 
-Biyoloji Faz 2 → Çok hücreli yaşam
-başlar.
-Bu evrede:
-Görev paylaşımı
-Organlaşma
-Adaptasyon hızlanır.
-2. Çeşitliliğin Zirveye Yükselmesi
-Çok hücrelilik ile:
-Bitkiler
-Mantarlar
-Erken hayvan formları
-ortaya çıkar.
-Ama hala:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Zihin = yok
-Bu dönem yalnızca biyolojik mimarinin kurulmasıdır.
-3. Ekosistemlerin Hazırlanması
-Bu evre:
-Atmosfer dengesi
-Besin zinciri
-Enerji döngüsü
-kurulmasını sağlar.
-Zanistarast açısından:
-Dünya, zihin boyutu için altyapı hazırlamaktadır.
-4. Ontolojik Mantık
-Boyutlar arası yasa:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/theories/03_BIOLOGICAL_PHASE_THEORY/02_MULTICELLULAR_EXPANSION_AND_COMPLEXITY.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-Alt boyut tamamlanmadan üst boyut açılmaz.
-Biyoloji:
-Karmaşıklık eşiğine ulaşınca
-Zihin boyutuna kapı açılır.
-5. Sonuç
-Çok hücreli evre:
-Yaşamın genişlemesi değil
-Gelecek zihin çağının hazırlığıdır.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

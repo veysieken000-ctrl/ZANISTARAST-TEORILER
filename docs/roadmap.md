@@ -1,34 +1,9 @@
-# ROADMAP
+# Tarihsel kamu sürümü
 
-## Phase 1 — Foundations (Completed)
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-- Dimensional Emergence
-- Geological Evolution
-- Biological Phase
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/roadmap.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## Phase 2 — Mind Evolution (Completed)
-
-- Mind Dimension Theory
-- Collapse Reset Theory
-
-## Phase 3 — Moral and Civilization Layer (Completed)
-
-- Moral Human Framework
-- Newroza Kawa Civilization Theory
-
-## Phase 4 — Unified Integration (Completed)
-
-- Master Map
-- Meta Equation
-- Unified Field
-
-## Phase 5 — Time Integration (Completed)
-
-- Unified Mind Time Theory
-- Entropy Transition Model
-
-## Phase 6 — Future Expansion
-
-- Simulation Models
-- Computational Framework
-- Scientific Visualization
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

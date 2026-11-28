@@ -1,41 +1,9 @@
-# METHODOLOGY
+# Tarihsel kamu sürümü
 
-## Scientific Approach
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Zanistarast uses a layered synthesis methodology:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/docs/methodology.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-1. Conceptual Modeling
-2. Evolutionary Sequencing
-3. Dimensional Mapping
-4. Collapse Analysis
-5. Stabilization Modeling
-
----
-
-## Research Logic
-
-Each theory follows:
-
-Observation → Model → Transition → Testability → Integration
-
----
-
-## Framework Design
-
-The system is designed as:
-
-- modular
-- expandable
-- self-consistent
-- cross-dimensional
-
----
-
-## Validation Principle
-
-Models are evaluated through:
-
-- logical consistency
-- dimensional continuity
-- entropy behavior
-- system stability
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

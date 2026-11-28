@@ -1,39 +1,9 @@
-# ZANISTARAST SYSTEM ARCHITECTURE
+# Tarihsel kamu sürümü
 
-## SYSTEM STATE
-ACTIVE RESEARCH FRAMEWORK
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/system/00_SYSTEM_ARCHITECTURE.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## STRUCTURE FLOW
-
-DIMENSION → GEOLOGY → BIOLOGY → MIND → ETHICS → CIVILIZATION → TIME → UNIFIED FIELD
-
----
-
-## MAIN COMPONENTS
-
-- Theory Blocks
-- Axiom System
-- Unified Equations
-- Stabilization Engine
-- Time Theory Integration
-
----
-
-## SYSTEM PRINCIPLE
-
-All models interact across layers.
-
-Knowledge must pass through structural validation.
-
----
-
-## GOAL
-
-Create a unified system capable of describing:
-
-- Evolution of intelligence
-- Dimensional transitions
-- Civilization continuity
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.
